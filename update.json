@@ -1,0 +1,24 @@
+{
+  "app": "target-note-v2",
+  "macos": {
+    "build": 16,
+    "version": "2.1.11",
+    "sha256": "4f960af388360b97e63f614307e7744297a757ea245e9633c8aa0e02b699d850",
+    "url": "https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.11/Target-Note-2.1.11-16-arm64.dmg",
+    "notes": "Launch checks with Update and Later. Moveable toolbar and selection menus, Lasso, full-screen shortcut, proportional resizing, zoom lock and per-page sync review. Mac users can install the optional second formula reader separately."
+  },
+  "windows": {
+    "build": 16,
+    "version": "2.1.11",
+    "sha256": "cb901188226e4bdb63c7a9a129172d2b0b50d2de020dd33541b3a9a18a2df52e",
+    "url": "https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.11/Target-Note-2.1.11-16-Windows-x64.zip",
+    "notes": "Launch checks with Update and Later. Moveable toolbar and selection menus, Lasso, full-screen shortcut, proportional resizing, zoom lock and per-page sync review. Mac users can install the optional second formula reader separately."
+  },
+  "android": {
+    "build": 16,
+    "version": "2.1.11",
+    "sha256": "3de5c07c9f9e86308572a48e296e9926dc886b5466201916e75db8a77a5ea671",
+    "url": "https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.11/Target-Note-2.1.11-16-Android.apk",
+    "notes": "Launch checks with Update and Later. Moveable toolbar and selection menus, Lasso, full-screen shortcut, proportional resizing, zoom lock and per-page sync review. Mac users can install the optional second formula reader separately."
+  }
+}

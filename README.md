@@ -4,6 +4,12 @@ A notebook and mathematics whiteboard for teaching, writing on PDFs and drawing 
 
 ![Dark grid notebook with a selected cuboid and the drawing tools](preview.png)
 
+## Download 2.1.11 · build 16
+
+**[Android APK](https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.11/Target-Note-2.1.11-16-Android.apk)** · **[Mac DMG](https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.11/Target-Note-2.1.11-16-arm64.dmg)** · **[Windows ZIP](https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.11/Target-Note-2.1.11-16-Windows-x64.zip)** · [Optional Mac formula model](https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.11/Target-Note-2.1.11-16-Mac-Formula-Optional.zip)
+
+[Release notes](https://github.com/targetmathematics01/target-note-2-downloads/releases/tag/v2.1.11) · [SHA-256 checksums](SHA256SUMS-2.1.11.txt)
+
 ## Install the classroom preview
 
 Use [GitHub Releases](https://github.com/targetmathematics01/target-note-2-downloads/releases) to get the files for your device. Use the named assets in a release. GitHub's automatic source archives contain only this download page and its documents.
@@ -11,7 +17,7 @@ Use [GitHub Releases](https://github.com/targetmathematics01/target-note-2-downl
 | Device | Package | How to start |
 | --- | --- | --- |
 | Android 7 or newer | Android.apk | Open the signed APK on the tablet. To upgrade, install over the existing copy and keep your notebooks. |
-| Mac with Apple silicon | arm64.dmg | Open the disk image and copy Target Note 2 to Applications. The preview is ad hoc signed and has not been notarized by Apple. macOS may block it. |
+| Apple silicon Mac, macOS 13+ | arm64.dmg | Open the disk image and copy Target Note 2 to Applications. The preview is ad hoc signed and has not been notarized by Apple. macOS may block it. |
 | Windows 10 or 11, 64-bit Intel/AMD | Windows-x64.zip | Choose Extract All. Keep the folder together and open target_note_app.exe. The preview is unsigned. Some OCR libraries require the Microsoft Visual C++ x64 runtime. |
 
 Back up important notebooks before upgrading. Test your pen and cloud folder before teaching live. The Windows build was checked through CrossOver on macOS. Native Windows hardware testing is pending.
