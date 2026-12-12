@@ -22,7 +22,7 @@ The standard Mac app includes offline math, Myanmar and English OCR. The additio
 
 ## Updates and privacy
 
-Open File & settings → Check for updates. Check at launch is optional. Updates are downloaded only when requested. On older builds paste the following URL into the feed field and choose Save & check.
+Open File & settings → Check for updates. The app checks at launch by default. Choose Update to review the new version, or Later to dismiss the notice. To switch to manual checks, turn off Check at launch and choose Save & check. Updates are downloaded only when requested. On older builds paste the following URL into the feed field and choose Save & check.
 
 ```
 https://raw.githubusercontent.com/targetmathematics01/target-note-2-downloads/main/update.json
