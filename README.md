@@ -4,11 +4,19 @@ A notebook and mathematics whiteboard for teaching, writing on PDFs and drawing 
 
 ![Dark grid notebook with a selected cuboid and the drawing tools](preview.png)
 
-## Download 2.1.11 · build 16
+## Download 2.1.15 · Android build 25 · Desktop build 23
 
-**[Android APK](https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.11/Target-Note-2.1.11-16-Android.apk)** · **[Mac DMG](https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.11/Target-Note-2.1.11-16-arm64.dmg)** · **[Windows ZIP](https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.11/Target-Note-2.1.11-16-Windows-x64.zip)** · [Optional Mac formula model](https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.11/Target-Note-2.1.11-16-Mac-Formula-Optional.zip)
+**[Android APK](https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.15/Target-Note-2.1.15-25-Android.apk)** · **[Mac DMG](https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.15/Target-Note-2.1.15-23-arm64.dmg)** · **[Windows ZIP](https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.15/Target-Note-2.1.15-23-Windows-x64.zip)** · [Optional Mac formula model](https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.11/Target-Note-2.1.11-16-Mac-Formula-Optional.zip)
 
-[Release notes](https://github.com/targetmathematics01/target-note-2-downloads/releases/tag/v2.1.11) · [SHA-256 checksums](SHA256SUMS-2.1.11.txt)
+[Release notes](https://github.com/targetmathematics01/target-note-2-downloads/releases/tag/v2.1.15) · [SHA-256 checksums](SHA256SUMS-2.1.15.txt)
+
+## Before updating
+
+Install over the current app. The regular Android download is build 25. The separately listed 2.1.11 recovery APK, build 26, is for emergency rollback only. A subsequent regular Android release must be build 27 or newer.
+
+**Auto Backup is enabled by default.** Desktop copies go to Documents/Target Note Backups. Android 10 and newer use Downloads/Target Note Backups. These files may be accessible outside the app, including all hidden answers. Anyone with folder access can read them. To stop new snapshots use Teaching Studio → Storage & backup. On Android 7–9 use Back up to folder manually.
+
+See the [Burmese guide](GUIDE-MM.md) for offline English and Myanmar OCR, handwriting search, graph editing, conflict review, folder recovery, storage and crash reports. Android background synchronization depends on OS scheduling and the linked provider.
 
 ## Install the classroom preview
 
@@ -34,7 +42,7 @@ Open File & settings → Check for updates. The app checks at launch by default.
 https://raw.githubusercontent.com/targetmathematics01/target-note-2-downloads/main/update.json
 ```
 
-Local notebooks stay on the device unless you share them or configure sync. If you turn on Auto Sync, your chosen storage provider handles transfers. Gemini OCR sends the selected content to Google when used. The optional desktop OCR bridge uses unencrypted HTTP and should be used only on a trusted private network.
+Backup folders may also be synced by a drive client on your device. If you turn on Auto Sync, your chosen storage provider handles transfers. Gemini OCR sends the selected content to Google when used. The optional desktop OCR bridge uses unencrypted HTTP and should be used only on a trusted private network.
 
 ## Use and licensing
 

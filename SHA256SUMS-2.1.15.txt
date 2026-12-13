@@ -1,0 +1,4 @@
+957484dac6c15fa1980f5253c4dd5d2d4b63426e8deb5eff60f99b032467ba0c  Target-Note-2.1.15-25-Android.apk
+8c7bfe55a8a1c6dbb3383f72913ac601b103c6ebf9895f1d326d8bf0258f6edc  Target-Note-2.1.15-23-arm64.dmg
+3ec3ae74e028f9d6b9d8fc3d3c484073dd04b6ac871f8597a33e3a8a79966eb4  Target-Note-2.1.15-23-Windows-x64.zip
+3de7ce0564e0c61626a2ed50d4a6f0b8192300653accd3ce25372dcad169fce6  Target-Note-2.1.11-recovery-26.apk

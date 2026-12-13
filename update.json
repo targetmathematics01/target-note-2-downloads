@@ -1,24 +1,24 @@
 {
   "app": "target-note-v2",
   "macos": {
-    "build": 16,
-    "version": "2.1.11",
-    "sha256": "4f960af388360b97e63f614307e7744297a757ea245e9633c8aa0e02b699d850",
-    "url": "https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.11/Target-Note-2.1.11-16-arm64.dmg",
-    "notes": "Launch checks with Update and Later. Moveable toolbar and selection menus, Lasso, full-screen shortcut, proportional resizing, zoom lock and per-page sync review. Mac users can install the optional second formula reader separately."
+    "build": 23,
+    "version": "2.1.15",
+    "sha256": "8c7bfe55a8a1c6dbb3383f72913ac601b103c6ebf9895f1d326d8bf0258f6edc",
+    "url": "https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.15/Target-Note-2.1.15-23-arm64.dmg",
+    "notes": "Auto Backup is enabled by default and includes hidden answers. See Storage & backup for details. Includes cloud recovery, Android offline text OCR, handwriting search, editable Graph lab and improvements for large PDFs."
   },
   "windows": {
-    "build": 16,
-    "version": "2.1.11",
-    "sha256": "cb901188226e4bdb63c7a9a129172d2b0b50d2de020dd33541b3a9a18a2df52e",
-    "url": "https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.11/Target-Note-2.1.11-16-Windows-x64.zip",
-    "notes": "Launch checks with Update and Later. Moveable toolbar and selection menus, Lasso, full-screen shortcut, proportional resizing, zoom lock and per-page sync review. Mac users can install the optional second formula reader separately."
+    "build": 23,
+    "version": "2.1.15",
+    "sha256": "3ec3ae74e028f9d6b9d8fc3d3c484073dd04b6ac871f8597a33e3a8a79966eb4",
+    "url": "https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.15/Target-Note-2.1.15-23-Windows-x64.zip",
+    "notes": "Auto Backup is enabled by default and includes hidden answers. See Storage & backup for details. Includes cloud recovery, Android offline text OCR, handwriting search, editable Graph lab and improvements for large PDFs."
   },
   "android": {
-    "build": 16,
-    "version": "2.1.11",
-    "sha256": "3de5c07c9f9e86308572a48e296e9926dc886b5466201916e75db8a77a5ea671",
-    "url": "https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.11/Target-Note-2.1.11-16-Android.apk",
-    "notes": "Launch checks with Update and Later. Moveable toolbar and selection menus, Lasso, full-screen shortcut, proportional resizing, zoom lock and per-page sync review. Mac users can install the optional second formula reader separately."
+    "build": 25,
+    "version": "2.1.15",
+    "sha256": "957484dac6c15fa1980f5253c4dd5d2d4b63426e8deb5eff60f99b032467ba0c",
+    "url": "https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.15/Target-Note-2.1.15-25-Android.apk",
+    "notes": "Auto Backup is enabled by default and includes hidden answers. See Storage & backup for details. Includes cloud recovery, Android offline text OCR, handwriting search, editable Graph lab and improvements for large PDFs."
   }
 }
