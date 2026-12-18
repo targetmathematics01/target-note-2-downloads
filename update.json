@@ -1,24 +1,24 @@
 {
   "app": "target-note-v2",
   "macos": {
-    "build": 23,
-    "version": "2.1.15",
-    "sha256": "8c7bfe55a8a1c6dbb3383f72913ac601b103c6ebf9895f1d326d8bf0258f6edc",
-    "url": "https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.15/Target-Note-2.1.15-23-arm64.dmg",
-    "notes": "Auto Backup is enabled by default and includes hidden answers. See Storage & backup for details. Includes cloud recovery, Android offline text OCR, handwriting search, editable Graph lab and improvements for large PDFs."
+    "build": 108,
+    "version": "2.1.27",
+    "sha256": "ac94b987d189431886d753a861ba397a3e866e4a4e08973ec66c2fadff0632fd",
+    "url": "https://target-note-downloads.trminn2026.workers.dev/target-note/108/Target-Note-2.1.27-108-arm64.dmg",
+    "notes": "Build 108 improves scrolling on dense handwriting pages at high zoom. Save your work and back up your notebooks before updating."
   },
   "windows": {
-    "build": 23,
-    "version": "2.1.15",
-    "sha256": "3ec3ae74e028f9d6b9d8fc3d3c484073dd04b6ac871f8597a33e3a8a79966eb4",
-    "url": "https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.15/Target-Note-2.1.15-23-Windows-x64.zip",
-    "notes": "Auto Backup is enabled by default and includes hidden answers. See Storage & backup for details. Includes cloud recovery, Android offline text OCR, handwriting search, editable Graph lab and improvements for large PDFs."
+    "build": 108,
+    "version": "2.1.27",
+    "sha256": "8eb04c522b650744a6406751f024232dc7b94db1af26a9438d358388115ae173",
+    "url": "https://target-note-downloads.trminn2026.workers.dev/target-note/108/Target-Note-2.1.27-108-Windows-x64.zip",
+    "notes": "Build 108 improves scrolling on dense handwriting pages at high zoom. Save your work and back up your notebooks before updating."
   },
   "android": {
-    "build": 25,
-    "version": "2.1.15",
-    "sha256": "957484dac6c15fa1980f5253c4dd5d2d4b63426e8deb5eff60f99b032467ba0c",
-    "url": "https://github.com/targetmathematics01/target-note-2-downloads/releases/download/v2.1.15/Target-Note-2.1.15-25-Android.apk",
-    "notes": "Auto Backup is enabled by default and includes hidden answers. See Storage & backup for details. Includes cloud recovery, Android offline text OCR, handwriting search, editable Graph lab and improvements for large PDFs."
+    "build": 108,
+    "version": "2.1.27",
+    "sha256": "bcc2cf64ea3a27a01f96782d4f77d1942afc45a9c2f1e97a867df46dc1fcb9a5",
+    "url": "https://target-note-downloads.trminn2026.workers.dev/target-note/108/Target-Note-2.1.27-108-Android.apk",
+    "notes": "Build 108 improves scrolling on dense handwriting pages at high zoom. Save your work and back up your notebooks before updating."
   }
 }
