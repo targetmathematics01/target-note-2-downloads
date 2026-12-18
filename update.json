@@ -4,21 +4,21 @@
     "build": 108,
     "version": "2.1.27",
     "sha256": "ac94b987d189431886d753a861ba397a3e866e4a4e08973ec66c2fadff0632fd",
-    "url": "https://target-note-downloads.trminn2026.workers.dev/target-note/108/Target-Note-2.1.27-108-arm64.dmg",
+    "url": "https://note.targetmath-igcse.com/target-note/108/Target-Note-2.1.27-108-arm64.dmg",
     "notes": "Build 108 improves scrolling on dense handwriting pages at high zoom. Save your work and back up your notebooks before updating."
   },
   "windows": {
     "build": 108,
     "version": "2.1.27",
     "sha256": "8eb04c522b650744a6406751f024232dc7b94db1af26a9438d358388115ae173",
-    "url": "https://target-note-downloads.trminn2026.workers.dev/target-note/108/Target-Note-2.1.27-108-Windows-x64.zip",
+    "url": "https://note.targetmath-igcse.com/target-note/108/Target-Note-2.1.27-108-Windows-x64.zip",
     "notes": "Build 108 improves scrolling on dense handwriting pages at high zoom. Save your work and back up your notebooks before updating."
   },
   "android": {
     "build": 108,
     "version": "2.1.27",
     "sha256": "bcc2cf64ea3a27a01f96782d4f77d1942afc45a9c2f1e97a867df46dc1fcb9a5",
-    "url": "https://target-note-downloads.trminn2026.workers.dev/target-note/108/Target-Note-2.1.27-108-Android.apk",
+    "url": "https://note.targetmath-igcse.com/target-note/108/Target-Note-2.1.27-108-Android.apk",
     "notes": "Build 108 improves scrolling on dense handwriting pages at high zoom. Save your work and back up your notebooks before updating."
   }
 }
