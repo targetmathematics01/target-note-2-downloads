@@ -1,24 +1,24 @@
 {
   "app": "target-note-v2",
   "macos": {
-    "build": 112,
-    "version": "2.1.31",
-    "sha256": "7bd8071bd81752610b98dedef8e63e119e7cf94ef2735e6ffc5518c26df4c5dc",
+    "build": 113,
+    "version": "2.1.32",
+    "sha256": "20671a8cdda092b379e65b95520ffa223487f6a11a23190186b8d7a9caeb8f7a",
     "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-arm64.dmg",
-    "notes": "Use Smart Pointer to select and move objects, explore 3D graphs in Calculus Workspace, and correct mixed handwriting with Teach OCR. Save your work and back up your notebooks before updating."
+    "notes": "Get a Premium code from Plan & Activation. Use one code on up to three approved devices. Free needs no code. Save and back up your notes before updating."
   },
   "windows": {
-    "build": 112,
-    "version": "2.1.31",
-    "sha256": "ba6ad0919162a5e23a7b291db685fa70de3e4a97b698070ff420d11a33c41672",
+    "build": 113,
+    "version": "2.1.32",
+    "sha256": "7199524dbecf04abfee5aa4320523d1ee3ff768204d769cf474f8d9d3e1172ba",
     "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-Windows-x64.zip",
-    "notes": "Use Smart Pointer to select and move objects, explore 3D graphs in Calculus Workspace, and correct mixed handwriting with Teach OCR. Save your work and back up your notebooks before updating."
+    "notes": "Get a Premium code from Plan & Activation. Use one code on up to three approved devices. Free needs no code. Save and back up your notes before updating."
   },
   "android": {
-    "build": 112,
-    "version": "2.1.31",
-    "sha256": "1b3d0eb41e65de49455928a480d08ef3e79a1a8871541b4a9c10cfcd51729f05",
+    "build": 113,
+    "version": "2.1.32",
+    "sha256": "88ccf9f457b117b8509051fe7a663face732ed549aa4ee7149a879717e0d42f7",
     "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-Android.apk",
-    "notes": "Use Smart Pointer to select and move objects, explore 3D graphs in Calculus Workspace, and correct mixed handwriting with Teach OCR. Save your work and back up your notebooks before updating."
+    "notes": "Get a Premium code from Plan & Activation. Use one code on up to three approved devices. Free needs no code. Save and back up your notes before updating."
   }
 }
