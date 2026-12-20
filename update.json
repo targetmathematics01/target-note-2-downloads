@@ -1,24 +1,24 @@
 {
   "app": "target-note-v2",
   "macos": {
-    "build": 108,
-    "version": "2.1.27",
-    "sha256": "ac94b987d189431886d753a861ba397a3e866e4a4e08973ec66c2fadff0632fd",
-    "url": "https://note.targetmath-igcse.com/target-note/108/Target-Note-2.1.27-108-arm64.dmg",
-    "notes": "Build 108 improves scrolling on dense handwriting pages at high zoom. Save your work and back up your notebooks before updating."
+    "build": 112,
+    "version": "2.1.31",
+    "sha256": "7bd8071bd81752610b98dedef8e63e119e7cf94ef2735e6ffc5518c26df4c5dc",
+    "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-arm64.dmg",
+    "notes": "Use Smart Pointer to select and move objects, explore 3D graphs in Calculus Workspace, and correct mixed handwriting with Teach OCR. Save your work and back up your notebooks before updating."
   },
   "windows": {
-    "build": 108,
-    "version": "2.1.27",
-    "sha256": "8eb04c522b650744a6406751f024232dc7b94db1af26a9438d358388115ae173",
-    "url": "https://note.targetmath-igcse.com/target-note/108/Target-Note-2.1.27-108-Windows-x64.zip",
-    "notes": "Build 108 improves scrolling on dense handwriting pages at high zoom. Save your work and back up your notebooks before updating."
+    "build": 112,
+    "version": "2.1.31",
+    "sha256": "ba6ad0919162a5e23a7b291db685fa70de3e4a97b698070ff420d11a33c41672",
+    "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-Windows-x64.zip",
+    "notes": "Use Smart Pointer to select and move objects, explore 3D graphs in Calculus Workspace, and correct mixed handwriting with Teach OCR. Save your work and back up your notebooks before updating."
   },
   "android": {
-    "build": 108,
-    "version": "2.1.27",
-    "sha256": "bcc2cf64ea3a27a01f96782d4f77d1942afc45a9c2f1e97a867df46dc1fcb9a5",
-    "url": "https://note.targetmath-igcse.com/target-note/108/Target-Note-2.1.27-108-Android.apk",
-    "notes": "Build 108 improves scrolling on dense handwriting pages at high zoom. Save your work and back up your notebooks before updating."
+    "build": 112,
+    "version": "2.1.31",
+    "sha256": "1b3d0eb41e65de49455928a480d08ef3e79a1a8871541b4a9c10cfcd51729f05",
+    "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-Android.apk",
+    "notes": "Use Smart Pointer to select and move objects, explore 3D graphs in Calculus Workspace, and correct mixed handwriting with Teach OCR. Save your work and back up your notebooks before updating."
   }
 }
