@@ -1,24 +1,24 @@
 {
   "app": "target-note-v2",
   "macos": {
-    "build": 115,
-    "version": "2.1.34",
-    "sha256": "679e9662150cbe675c3768e40fb0e5ecbc597669f60fc997afb4703e2c717094",
+    "build": 116,
+    "version": "2.1.35",
+    "sha256": "1d730d1e3f56f8deb64daa5a59cd7ea0c2b9f8feae62e8f2c420a674ba9c7357",
     "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-arm64.dmg",
-    "notes": "Choose Beam or Classic Compass, snap the needle to a point and drag the pencil tip to draw. Save and back up your notes before updating."
+    "notes": "The controls for Beam Compass and Classic Compass stay in view as you scroll, zoom or move the compass near the page edge. Save and back up your notes before updating."
   },
   "windows": {
-    "build": 115,
-    "version": "2.1.34",
-    "sha256": "abb05df53f730e99bf4ed9c22cb54981de20e3249ef78e2efd3bd4f8243445cf",
+    "build": 116,
+    "version": "2.1.35",
+    "sha256": "868a614937cd83aeb43f46e93559a5d3e940ca0fe3f988786e1fb279f2a880ea",
     "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-Windows-x64.zip",
-    "notes": "Choose Beam or Classic Compass, snap the needle to a point and drag the pencil tip to draw. Save and back up your notes before updating."
+    "notes": "The controls for Beam Compass and Classic Compass stay in view as you scroll, zoom or move the compass near the page edge. Save and back up your notes before updating."
   },
   "android": {
-    "build": 115,
-    "version": "2.1.34",
-    "sha256": "64651d462837f27b67ac376b0a79b8bad9e8dcb93ded076c660bad712872a9d7",
+    "build": 116,
+    "version": "2.1.35",
+    "sha256": "c2c5d21edb6c2314c343db99ca5ad400f888451da6d4ba1baabf6af5ed0184d6",
     "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-Android.apk",
-    "notes": "Choose Beam or Classic Compass, snap the needle to a point and drag the pencil tip to draw. Save and back up your notes before updating."
+    "notes": "The controls for Beam Compass and Classic Compass stay in view as you scroll, zoom or move the compass near the page edge. Save and back up your notes before updating."
   }
 }
