@@ -1,24 +1,24 @@
 {
   "app": "target-note-v2",
   "macos": {
-    "build": 116,
-    "version": "2.1.35",
-    "sha256": "1d730d1e3f56f8deb64daa5a59cd7ea0c2b9f8feae62e8f2c420a674ba9c7357",
+    "build": 126,
+    "version": "3.0.6",
+    "sha256": "999054b43a444cf5a478e31fd293b2f4bd618d096049aa62f849713f5e7ff7af",
     "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-arm64.dmg",
-    "notes": "The controls for Beam Compass and Classic Compass stay in view as you scroll, zoom or move the compass near the page edge. Save and back up your notes before updating."
+    "notes": "Target Note 2 is now Target NoteLab. Select handwritten maths with Lasso and use Target Cal in Premium to insert the expression and answer. Save and back up your notebooks before updating."
   },
   "windows": {
-    "build": 116,
-    "version": "2.1.35",
-    "sha256": "868a614937cd83aeb43f46e93559a5d3e940ca0fe3f988786e1fb279f2a880ea",
+    "build": 126,
+    "version": "3.0.6",
+    "sha256": "50ae10c241070540db5b95cbc5bb2c976112a2374deef36835580d75431e08b0",
     "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-Windows-x64.zip",
-    "notes": "The controls for Beam Compass and Classic Compass stay in view as you scroll, zoom or move the compass near the page edge. Save and back up your notes before updating."
+    "notes": "Target Note 2 is now Target NoteLab. Select handwritten maths with Lasso and use Target Cal in Premium to insert the expression and answer. Save and back up your notebooks before updating."
   },
   "android": {
-    "build": 116,
-    "version": "2.1.35",
-    "sha256": "c2c5d21edb6c2314c343db99ca5ad400f888451da6d4ba1baabf6af5ed0184d6",
+    "build": 126,
+    "version": "3.0.6",
+    "sha256": "f0c62b18614dbd90272d041bf17afa77c02a5cbc2703da9b1c087324937cbc8d",
     "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-Android.apk",
-    "notes": "The controls for Beam Compass and Classic Compass stay in view as you scroll, zoom or move the compass near the page edge. Save and back up your notes before updating."
+    "notes": "Target Note 2 is now Target NoteLab. Select handwritten maths with Lasso and use Target Cal in Premium to insert the expression and answer. Save and back up your notebooks before updating."
   }
 }
