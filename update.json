@@ -1,18 +1,20 @@
 {
   "app": "target-note-v2",
   "macos": {
-    "build": 126,
-    "version": "3.0.6",
-    "sha256": "999054b43a444cf5a478e31fd293b2f4bd618d096049aa62f849713f5e7ff7af",
-    "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-arm64.dmg",
-    "notes": "Target Note 2 is now Target NoteLab. Select handwritten maths with Lasso and use Target Cal in Premium to insert the expression and answer. Save and back up your notebooks before updating."
+    "status": "withdrawn",
+    "build": 0,
+    "version": "",
+    "url": "",
+    "sha256": "",
+    "notes": "Desktop installers are available manually on the download page."
   },
   "windows": {
-    "build": 126,
-    "version": "3.0.6",
-    "sha256": "50ae10c241070540db5b95cbc5bb2c976112a2374deef36835580d75431e08b0",
-    "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-Windows-x64.zip",
-    "notes": "Target Note 2 is now Target NoteLab. Select handwritten maths with Lasso and use Target Cal in Premium to insert the expression and answer. Save and back up your notebooks before updating."
+    "status": "withdrawn",
+    "build": 0,
+    "version": "",
+    "url": "",
+    "sha256": "",
+    "notes": "Desktop installers are available manually on the download page."
   },
   "android": {
     "build": 129,
