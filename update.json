@@ -15,10 +15,10 @@
     "notes": "Target Note 2 is now Target NoteLab. Select handwritten maths with Lasso and use Target Cal in Premium to insert the expression and answer. Save and back up your notebooks before updating."
   },
   "android": {
-    "build": 126,
-    "version": "3.0.6",
-    "sha256": "f0c62b18614dbd90272d041bf17afa77c02a5cbc2703da9b1c087324937cbc8d",
+    "build": 129,
+    "version": "3.0.9",
+    "sha256": "cc79177556000cb3e99ea83684cf7b5e4efec502007e1aee63b851cecbc0e120",
     "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-Android.apk",
-    "notes": "Target Note 2 is now Target NoteLab. Select handwritten maths with Lasso and use Target Cal in Premium to insert the expression and answer. Save and back up your notebooks before updating."
+    "notes": "Back up your notebooks before updating. In Target Cal, use Insert Result to add stacked fractions and complex expressions to the page."
   }
 }
