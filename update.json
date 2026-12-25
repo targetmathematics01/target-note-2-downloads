@@ -17,10 +17,10 @@
     "notes": "Desktop installers are available manually on the download page."
   },
   "android": {
-    "build": 129,
-    "version": "3.0.9",
-    "sha256": "cc79177556000cb3e99ea83684cf7b5e4efec502007e1aee63b851cecbc0e120",
+    "build": 140,
+    "version": "3.0.20",
+    "sha256": "efc85e9e4f871e570e87f9791d4501686594e35484aa3c649f8092f487e192c4",
     "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-Android.apk",
-    "notes": "Back up your notebooks before updating. In Target Cal, use Insert Result to add stacked fractions and complex expressions to the page."
+    "notes": "Back up your notebooks before updating. Select a handwritten expression with Lasso, tap the Calculator icon, then use Insert Result to add the expression and answer in LaTeX."
   }
 }
