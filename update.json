@@ -17,10 +17,10 @@
     "notes": "Desktop installers are available manually on the download page."
   },
   "android": {
-    "build": 140,
-    "version": "3.0.20",
-    "sha256": "efc85e9e4f871e570e87f9791d4501686594e35484aa3c649f8092f487e192c4",
+    "build": 141,
+    "version": "3.0.21",
+    "sha256": "1dcf4f2e3ad4c60f653ccc67f41a3ba5a08d123544710d3912d23fc4d71de89c",
     "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-Android.apk",
-    "notes": "Back up your notebooks before updating. Select a handwritten expression with Lasso, tap the Calculator icon, then use Insert Result to add the expression and answer in LaTeX."
+    "notes": "Back up your notebooks before updating. Enter a function once with CALC, then type the next value of x. Use S\u2194D to switch between the exact result and its decimal."
   }
 }
