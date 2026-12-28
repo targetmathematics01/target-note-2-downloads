@@ -1,20 +1,18 @@
 {
   "app": "target-note-v2",
   "macos": {
-    "status": "withdrawn",
-    "build": 0,
-    "version": "",
-    "url": "",
-    "sha256": "",
-    "notes": "Desktop installers are available manually on the download page."
+    "build": 141,
+    "version": "3.0.21",
+    "sha256": "22805ca49d5df4747e692027737abab271954c305b570ec776f655f8bd6d0b2d",
+    "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-arm64.dmg",
+    "notes": "Apple silicon Mac only. This Standard app has no Developer ID or Apple notarization. macOS may show a warning. Back up your notebooks before updating. Use CALC for successive x values and S\u2194D for exact or decimal results."
   },
   "windows": {
-    "status": "withdrawn",
-    "build": 0,
-    "version": "",
-    "url": "",
-    "sha256": "",
-    "notes": "Desktop installers are available manually on the download page."
+    "build": 141,
+    "version": "3.0.21",
+    "sha256": "181f7640644a15873a5c3814b664b1c072562998ef66e7773643001b1c8a6dc2",
+    "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-Windows-x64.zip",
+    "notes": "Windows x64 only. The app in this ZIP is unsigned. Windows may show Unknown publisher. Use Extract All to a new folder. Back up your notebooks before updating. Use CALC for successive x values and S\u2194D for exact or decimal results."
   },
   "android": {
     "build": 141,
