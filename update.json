@@ -1,24 +1,24 @@
 {
   "app": "target-note-v2",
   "macos": {
-    "build": 141,
-    "version": "3.0.21",
-    "sha256": "22805ca49d5df4747e692027737abab271954c305b570ec776f655f8bd6d0b2d",
+    "build": 142,
+    "version": "3.0.22",
+    "sha256": "a0220ec6d6d51aef77f7f3326dbcffe9ccbb3ecba07ec01c70624c2b16149ce6",
     "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-arm64.dmg",
-    "notes": "Apple silicon Mac only. This Standard app has no Developer ID or Apple notarization. macOS may show a warning. Back up your notebooks before updating. Use CALC for successive x values and S\u2194D for exact or decimal results."
+    "notes": "Apple silicon Mac. This download is not notarized by Apple. Save and back up your notebooks before updating. Write and scroll more smoothly on long pages. Wait for Synced before switching devices."
   },
   "windows": {
-    "build": 141,
-    "version": "3.0.21",
-    "sha256": "181f7640644a15873a5c3814b664b1c072562998ef66e7773643001b1c8a6dc2",
+    "build": 142,
+    "version": "3.0.22",
+    "sha256": "4295989b35de6e3d62aff1b1a520ee09687fd7a270e262964cffb0f67bda51ec",
     "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-Windows-x64.zip",
-    "notes": "Windows x64 only. The app in this ZIP is unsigned. Windows may show Unknown publisher. Use Extract All to a new folder. Back up your notebooks before updating. Use CALC for successive x values and S\u2194D for exact or decimal results."
+    "notes": "Windows x64. The ZIP contains an unsigned app. Choose Extract All before opening it. Save and back up your notebooks before updating. Write and scroll more smoothly on long pages. Wait for Synced before switching devices."
   },
   "android": {
-    "build": 141,
-    "version": "3.0.21",
-    "sha256": "1dcf4f2e3ad4c60f653ccc67f41a3ba5a08d123544710d3912d23fc4d71de89c",
+    "build": 142,
+    "version": "3.0.22",
+    "sha256": "8338500b6b4897188f1941e8f8671bd89d14e62b1ac64ec56d5396a61395a63f",
     "url": "https://note.targetmath-igcse.com/target-note/latest/Target-Note-Android.apk",
-    "notes": "Back up your notebooks before updating. Enter a function once with CALC, then type the next value of x. Use S\u2194D to switch between the exact result and its decimal."
+    "notes": "Save and back up your notebooks before updating. Write and scroll more smoothly on long pages. Wait for Synced before switching devices."
   }
 }
